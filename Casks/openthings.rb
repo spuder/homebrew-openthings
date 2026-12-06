@@ -1,7 +1,7 @@
 # Updated automatically by the Desktop workflow in spuder/OpenThings when a v* tag is released.
 cask "openthings" do
-  version "0.19.0"
-  sha256 "b49b827faaee493b0f7f0b88ec83bcf3a2fb76df23f902a3a031f3d997376a13"
+  version "0.20.0"
+  sha256 "7796d6fac5884e795cf9f63e5408c95cbf7f5729ab198b98dd56fedab3a3d9d0"
 
   url "https://github.com/spuder/OpenThings/releases/download/v#{version}/OpenThings-#{version}-macos-universal.dmg"
   name "OpenThings"
